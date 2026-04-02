@@ -1,0 +1,11 @@
+[build]
+  # Netlify will run this build command
+  command = "flutter build web --release"
+  # Once built, Netlify looks here for the deployable files
+  publish = "build/web"
+
+[[redirects]]
+  # This makes Flutter Web's navigation/routing work properly when a user reloads a subpage
+  from = "/*"
+  to = "/index.html"
+  status = 200
