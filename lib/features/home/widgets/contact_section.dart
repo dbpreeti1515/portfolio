@@ -98,6 +98,16 @@ class _ContactSectionState extends State<ContactSection> {
             ),
           ),
           const SizedBox(height: 40),
+          const Text(
+            "Open to Senior Flutter roles, mobile leadership opportunities, and product-focused teams building meaningful user experiences. If you are hiring for cross-platform mobile development, team leadership, or Firebase-backed products, I would love to connect.",
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              fontSize: 16,
+              height: 1.7,
+              color: Colors.white70,
+            ),
+          ),
+          const SizedBox(height: 28),
           GlassmorphicContainer(
             padding: const EdgeInsets.all(32),
             child: Column(
@@ -159,17 +169,17 @@ class _ContactSectionState extends State<ContactSection> {
             children: [
               IconButton(
                 icon: const FaIcon(FontAwesomeIcons.linkedin, size: 30, color: Colors.white70),
-                onPressed: () => _launchURL("https://linkedin.com/in/preetivishwakarma"),
+                onPressed: () => _launchURL("https://linkedin.com/in/preeti-vishwakarma-bb5173211"),
               ),
               const SizedBox(width: 20),
               IconButton(
                 icon: const FaIcon(FontAwesomeIcons.github, size: 30, color: Colors.white70),
-                onPressed: () => _launchURL("https://github.com/preetivishwakarma"),
+                onPressed: () => _launchURL("https://github.com/preetivishwakarma154"),
               ),
               const SizedBox(width: 20),
               IconButton(
-                icon: const FaIcon(FontAwesomeIcons.twitter, size: 30, color: Colors.white70),
-                onPressed: () => _launchURL("https://twitter.com/"),
+                icon: const FaIcon(FontAwesomeIcons.penNib, size: 30, color: Colors.white70),
+                onPressed: () => _launchURL("https://vishwakarmaji154.blogspot.com/"),
               ),
             ],
           ),

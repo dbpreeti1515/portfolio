@@ -32,7 +32,7 @@ class AboutSection extends StatelessWidget {
         ),
         const SizedBox(height: 24),
         const Text(
-          "I am a Senior Flutter Developer and Mobile Team Lead with 4+ years of experience engineering scalable, high-performance applications for millions of users. Operating at an MNC scale, I have led technical squads of 5+ developers, taking full ownership of release cycles, CI/CD pipelines, and complex architectures (Riverpod, Bloc, Clean Architecture). My work consistently demonstrates tangible impact—from reducing crash rates to 99.9% to achieving 40%+ UI performance optimizations through meticulous widget rendering and native profiling.",
+          "I am a Senior Flutter Developer and Mobile Team Lead with 3.5+ years of experience building production-ready applications across e-commerce, social networking, recruitment, and enterprise workflows. My focus is turning product requirements into reliable Android and iOS experiences using Flutter, Dart, Firebase, REST APIs, and maintainable app architecture.\n\nAlongside hands-on development, I lead teams of 3-5 developers, contribute to architecture and delivery planning, mentor junior engineers, and work directly with clients, designers, and QA to keep releases on track. I care deeply about performance, clean code, and building products that solve real business problems rather than just shipping features.",
           style: TextStyle(fontSize: 18, height: 1.6, color: Colors.white70),
         ),
         const SizedBox(height: 40),

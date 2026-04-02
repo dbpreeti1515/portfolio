@@ -27,17 +27,59 @@ class SkillsSection extends StatelessWidget {
                 return Row(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Expanded(child: _buildSkillCategory("Mobile & Frontend", ["Flutter", "Dart", "Firebase", "State Management (Riverpod/Bloc)"], [95, 95, 85, 90])),
+                    Expanded(
+                      child: _buildSkillCategory(
+                        "Mobile Development",
+                        const [
+                          "Flutter, Dart, Android, iOS",
+                          "Cross-platform app development and production delivery",
+                          "Responsive UI implementation and reusable component design",
+                        ],
+                      ),
+                    ),
                     const SizedBox(width: 40),
-                    Expanded(child: _buildSkillCategory("Tools & Architecture", ["Clean Architecture", "MVVM", "Git/GitHub", "App Publishing"], [90, 90, 85, 95])),
+                    Expanded(
+                      child: _buildSkillCategory(
+                        "Architecture & State Management",
+                        const [
+                          "GetX, Provider, Bloc, Riverpod",
+                          "MVC, MVVM, modular navigation with Go Router",
+                          "Scalable feature design, code review, and maintainability",
+                        ],
+                      ),
+                    ),
                   ],
                 );
               } else {
                 return Column(
                   children: [
-                    _buildSkillCategory("Mobile & Frontend", ["Flutter", "Dart", "Firebase", "State Management (Riverpod/Bloc)"], [95, 95, 85, 90]),
+                    _buildSkillCategory(
+                      "Mobile Development",
+                      const [
+                        "Flutter, Dart, Android, iOS",
+                        "Cross-platform app development and production delivery",
+                        "Responsive UI implementation and reusable component design",
+                      ],
+                    ),
                     const SizedBox(height: 40),
-                    _buildSkillCategory("Tools & Architecture", ["Clean Architecture", "MVVM", "Git/GitHub", "App Publishing"], [90, 90, 85, 95]),
+                    _buildSkillCategory(
+                      "Architecture & State Management",
+                      const [
+                        "GetX, Provider, Bloc, Riverpod",
+                        "MVC, MVVM, modular navigation with Go Router",
+                        "Scalable feature design, code review, and maintainability",
+                      ],
+                    ),
+                    const SizedBox(height: 40),
+                    _buildSkillCategory(
+                      "Backend, Integrations & Delivery",
+                      const [
+                        "Firebase Auth, Firestore, Storage, Analytics, FCM",
+                        "REST APIs, SQLite, Hive, SQFlite, MySQL",
+                        "Aeropay, Stripe, Razorpay, In-App Purchases, AdMob",
+                        "Play Store and App Store release management",
+                      ],
+                    ),
                   ],
                 );
               }
@@ -48,7 +90,7 @@ class SkillsSection extends StatelessWidget {
     );
   }
 
-  Widget _buildSkillCategory(String title, List<String> skills, List<int> percentages) {
+  Widget _buildSkillCategory(String title, List<String> skills) {
     return GlassmorphicContainer(
       padding: const EdgeInsets.all(24),
       child: Column(
@@ -60,8 +102,8 @@ class SkillsSection extends StatelessWidget {
           ),
           const SizedBox(height: 24),
           for (int i = 0; i < skills.length; i++) ...[
-            _AnimatedProgressBar(skill: skills[i], percentage: percentages[i]),
-            if (i < skills.length - 1) const SizedBox(height: 16),
+            _SkillBullet(text: skills[i]),
+            if (i < skills.length - 1) const SizedBox(height: 14),
           ]
         ],
       ),
@@ -69,50 +111,29 @@ class SkillsSection extends StatelessWidget {
   }
 }
 
-class _AnimatedProgressBar extends StatelessWidget {
-  final String skill;
-  final int percentage;
+class _SkillBullet extends StatelessWidget {
+  final String text;
 
-  const _AnimatedProgressBar({required this.skill, required this.percentage});
+  const _SkillBullet({required this.text});
 
   @override
   Widget build(BuildContext context) {
-    return Column(
+    return Row(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          children: [
-            Text(skill, style: const TextStyle(color: Colors.white70)),
-            Text("$percentage%", style: const TextStyle(color: Color(0xFF45A29E))),
-          ],
+        const Padding(
+          padding: EdgeInsets.only(top: 4),
+          child: Icon(Icons.circle, size: 8, color: Color(0xFF66FCF1)),
         ),
-        const SizedBox(height: 8),
-        Container(
-          height: 8,
-          width: double.infinity,
-          decoration: BoxDecoration(
-            color: Colors.white10,
-            borderRadius: BorderRadius.circular(4),
-          ),
-          child: TweenAnimationBuilder<double>(
-            tween: Tween(begin: 0.0, end: percentage / 100),
-            duration: const Duration(seconds: 2),
-            curve: Curves.easeOutCubic,
-            builder: (context, value, child) {
-              return FractionallySizedBox(
-                alignment: Alignment.centerLeft,
-                widthFactor: value,
-                child: Container(
-                  decoration: BoxDecoration(
-                    gradient: const LinearGradient(
-                      colors: [Color(0xFF45A29E), Color(0xFF66FCF1)],
-                    ),
-                    borderRadius: BorderRadius.circular(4),
-                  ),
-                ),
-              );
-            },
+        const SizedBox(width: 12),
+        Expanded(
+          child: Text(
+            text,
+            style: const TextStyle(
+              color: Colors.white70,
+              fontSize: 15,
+              height: 1.6,
+            ),
           ),
         ),
       ],

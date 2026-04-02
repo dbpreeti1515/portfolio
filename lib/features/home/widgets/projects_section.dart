@@ -34,7 +34,7 @@ class ProjectsSection extends StatelessWidget {
                   crossAxisCount: crossAxisCount,
                   crossAxisSpacing: 24,
                   mainAxisSpacing: 24,
-                  childAspectRatio: isDesktop ? 1.0 : 0.8,
+                  childAspectRatio: isDesktop ? 0.95 : 0.82,
                 ),
                 itemCount: dummyProjects.length,
                 itemBuilder: (context, index) {
@@ -127,14 +127,15 @@ class _ProjectCardState extends State<_ProjectCard> {
                         const SizedBox(height: 8),
                         Text(
                           widget.project.description,
-                          maxLines: 2,
+                          maxLines: 3,
                           overflow: TextOverflow.ellipsis,
-                          style: const TextStyle(color: Colors.white70),
+                          style: const TextStyle(color: Colors.white70, height: 1.5),
                         ),
                         const Spacer(),
                         Wrap(
                           spacing: 8,
-                          children: widget.project.techStack.take(3).map((tech) => Text(
+                          runSpacing: 6,
+                          children: widget.project.techStack.take(4).map((tech) => Text(
                             "#$tech",
                             style: const TextStyle(color: Color(0xFF66FCF1), fontSize: 12),
                           )).toList(),

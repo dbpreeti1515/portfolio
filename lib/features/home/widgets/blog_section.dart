@@ -7,19 +7,19 @@ class BlogSection extends StatelessWidget {
 
   final List<Map<String, String>> staticBlogs = const [
     {
-      "title": "Flutter Clean Architecture in 2024",
-      "preview": "A complete guide to organizing your Flutter projects with Riverpod and MVVM...",
-      "link": "https://medium.com/"
+      "title": "Technical Blog",
+      "preview": "Thoughts on Flutter development, Android fundamentals, and lessons from building production apps.",
+      "link": "https://vishwakarmaji154.blogspot.com/"
     },
     {
-      "title": "Optimizing Flutter Web Performance",
-      "preview": "Learn how I achieved a 30% performance boost by tweaking the rendering engine...",
-      "link": "https://medium.com/"
+      "title": "GitHub Projects",
+      "preview": "Code, experiments, and project work that reflect my approach to clean implementation and delivery.",
+      "link": "https://github.com/preetivishwakarma154"
     },
     {
-      "title": "My journey from Android to Flutter",
-      "preview": "Reflecting on my career transition over the last 3.5 years as a mobile developer...",
-      "link": "https://medium.com/"
+      "title": "What I'm Exploring",
+      "preview": "Performance optimization, scalable Flutter architecture, Firebase workflows, and stronger mobile product execution.",
+      "link": "https://www.linkedin.com/in/preeti-vishwakarma-bb5173211/"
     }
   ];
 

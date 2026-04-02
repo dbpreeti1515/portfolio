@@ -57,7 +57,7 @@ class HeroSection extends StatelessWidget {
           SlideUpWrapper(
             delay: const Duration(milliseconds: 300),
             child: Text(
-              'I build production-ready mobile & web apps.',
+              'I build scalable Flutter apps that ship and perform.',
               style: GoogleFonts.inter(
                 fontSize: ResponsiveLayout.heroFontSize(context) * 0.7,
                 fontWeight: FontWeight.bold,
@@ -72,7 +72,7 @@ class HeroSection extends StatelessWidget {
             child: SizedBox(
               width: 600,
               child: Text(
-                'Senior Flutter Developer and Team Lead with 3.5 years of experience building cross-platform mobile applications using Flutter and Dart. Experienced in architecting scalable apps, integrating REST APIs and Firebase, improving performance, and delivering production-ready features across Android and iOS.\n\nStrong track record of collaborating with product, design, and QA teams, mentoring developers, and driving clean, maintainable code through structured architecture and code reviews.',
+                'Senior Flutter Developer and Mobile Team Lead with 3.5+ years of experience delivering 8+ production apps across e-commerce, social, recruitment, and service platforms. I specialize in Flutter, Dart, Firebase, REST APIs, payment integrations, and performance optimization for Android and iOS.\n\nI lead delivery from requirements to release, mentor developers through code reviews and pairing, and build maintainable mobile products that balance user experience, business goals, and engineering quality.',
                 style: GoogleFonts.inter(
                   fontSize: 16,
                   height: 1.6,
@@ -102,7 +102,7 @@ class HeroSection extends StatelessWidget {
                         await launchUrl(url);
                       } else {
                         // Provide a hosted fallback for mobile
-                        final url = Uri.parse('https://drive.google.com/file/d/placeholder/view');
+                        final url = Uri.parse('assets/Preeti_Vishwakarma_Resume.pdf');
                         await launchUrl(url, mode: LaunchMode.externalApplication);
                       }
                     } catch (e) {
@@ -113,12 +113,12 @@ class HeroSection extends StatelessWidget {
                   icon: Icons.download,
                 ),
                 IconButton(
-                  onPressed: () => launchUrl(Uri.parse('https://github.com/preetivishwakarma')),
+                  onPressed: () => launchUrl(Uri.parse('https://github.com/preetivishwakarma154')),
                   icon: const FaIcon(FontAwesomeIcons.github, size: 28),
                   color: Colors.white,
                 ),
                 IconButton(
-                  onPressed: () => launchUrl(Uri.parse('https://linkedin.com/in/preetivishwakarma')),
+                  onPressed: () => launchUrl(Uri.parse('https://linkedin.com/in/preeti-vishwakarma-bb5173211')),
                   icon: const FaIcon(FontAwesomeIcons.linkedin, size: 28),
                   color: Colors.white,
                 ),
